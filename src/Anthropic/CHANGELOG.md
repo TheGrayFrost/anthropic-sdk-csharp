@@ -1,5 +1,13 @@
 # Changelog
 
+## 12.11.0 (2026-03-31)
+
+Full Changelog: [Anthropic-v12.10.0...Anthropic-v12.11.0](https://github.com/anthropics/anthropic-sdk-csharp/compare/Anthropic-v12.10.0...Anthropic-v12.11.0)
+
+### Features
+
+* **client:** enable gzip decompression ([8fe5303](https://github.com/anthropics/anthropic-sdk-csharp/commit/8fe5303cb0c0b989f0ba6b32ac1f8a1725cfd910))
+
 ## 12.10.0 (2026-03-31)
 
 Full Changelog: [Anthropic-v12.9.0...Anthropic-v12.10.0](https://github.com/anthropics/anthropic-sdk-csharp/compare/Anthropic-v12.9.0...Anthropic-v12.10.0)
